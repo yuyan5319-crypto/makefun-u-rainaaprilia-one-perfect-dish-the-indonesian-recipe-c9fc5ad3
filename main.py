@@ -9,6 +9,11 @@ see / smell / hear checkpoint plus exact seconds or grams.
 
 import os
 
+# The dish, in short: Nasi Goreng — Indonesian fried rice, done the
+# home-cook way. The signature is wok hei over high heat, a fresh-ground
+# bumbu spice paste fried until fragrant, and kecap manis caramelised
+# along the wok's edge at the end. This file's only output is the
+# full recipe text below, written in Chinese.
 RECIPE = """印尼炒饭 Nasi Goreng · 铁锅镬气与现磨香料酱
 招牌技法：铁锅大火镬气，现磨香料酱（bumbu）先煸出油香，甜酱油最后沿锅边淋入焦糖化。香料酱是灵魂：红葱头给甜、蒜给香、辣椒给辣、虾酱给咸鲜，缺一样味道就塌一半。全程大火不停手，锅铲从锅底翻起，别压米饭，压了就出浆粘锅。上桌先闻到镬气焦香与虾酱的咸鲜，米粒微焦、蛋香打底，一口先甜后辣。米饭须用隔夜冷饭，粒粒干爽才炒得出镬气；现煮的饭太湿，下锅就成糊。
 备料：鸡腿肉切1厘米丁，少许盐抓匀；米饭捏散，青葱切段，酸橙对半切。
